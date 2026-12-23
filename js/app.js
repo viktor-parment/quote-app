@@ -20,7 +20,7 @@ function showRandomQuote() {
   quoteAuthor.textContent = quote.author;
   quoteCategory.textContent = quote.category;
   quoteCard.classList.remove("is-favorite");
-  favBtn.textContent = "☆ Favorit";
+  favBtn.textContent = "☆";
 }
 
 function toggleTheme() {
@@ -29,11 +29,7 @@ function toggleTheme() {
 
 function toggleFavorite() {
   const isFavorite = quoteCard.classList.toggle("is-favorite");
-  if (isFavorite) {
-    favBtn.textContent = "★ Favoritmarkerad";
-  } else {
-    favBtn.textContent = "☆ Favorit";
-  }
+  favBtn.textContent = isFavorite ? "★" : "☆";
 }
 
 newQuoteBtn.addEventListener("click", showRandomQuote);
