@@ -9,6 +9,8 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100vh;
+  font-family: Helvetica, Arial, sans-serif;
+  transition: background-color 0.4s ease, color 0.4s ease;
 }
 
 .dark-mode {
@@ -35,6 +37,7 @@ header {
   justify-content: space-between;
   align-items: center;
   min-height: 10vh;
+  font-family: Helvetica, Arial, sans-serif;
 }
 
 .quote-card {
@@ -47,7 +50,30 @@ header {
   padding: 32px;
   border-radius: 12px;
   box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.3);
-  max-width: 500px;
+  max-width: 400px;
+  transition: background-color 0.4s ease, color 0.4s ease;
+}
+
+#quote-text {
+  font-family: Baskerville;
+  font-style: italic;
+  font-size: 1.75rem;
+  text-wrap: balance;
+  padding-bottom: 24px;
+}
+
+#quote-author {
+  font-family: Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  padding-bottom: 8px;
+}
+
+#quote-category {
+  font-family: Helvetica, Arial, sans-serif;
+  font-size: 0.8em;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+
 }
 
 .is-favorite {
@@ -61,6 +87,7 @@ button {
   background-color: #2b6777;
   color: white;
   cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 button:hover {
