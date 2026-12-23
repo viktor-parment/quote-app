@@ -55,7 +55,7 @@ header {
 }
 
 #quote-text {
-  font-family: Baskerville;
+  font-family: Baskerville, Georgia, serif;
   font-style: italic;
   font-size: 1.75rem;
   text-wrap: balance;

@@ -16,7 +16,7 @@ async function loadQuotes() {
 function showRandomQuote() {
   const index = Math.floor(Math.random() * quotes.length);
   const quote = quotes[index];
-  quoteText.textContent = `”${quote.quote}”`;;
+  quoteText.textContent = `”${quote.quote}”`;
   quoteAuthor.textContent = quote.author;
   quoteCategory.textContent = quote.category;
   quoteCard.classList.remove("is-favorite");
