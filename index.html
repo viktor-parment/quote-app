@@ -1,10 +1,31 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="sv">
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quote machine</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
 </head>
 <body>
+<header>
+  <h1>Daglig Inspiration</h1>
+  <button id="theme-btn" type="button">Dark mode</button>
+</header>
 
+<main>
+  <article class="quote-card">
+    <p id="quote-text"></p>
+    <p id="quote-author"></p>
+    <span id="quote-category"></span>
+    <div class="quote-buttons">
+      <button id="new-quote-btn" type="button">Nytt citat</button>
+      <button id="fav-btn" type="button" aria-label="Markera som favorit"></button>
+    </div>
+  </article>
+</main>
+<footer>
+  <p>&copy; 2026 Viktor Parment. Alla rättigheter förbehållna.</p>
+</footer>
 </body>
 </html>
